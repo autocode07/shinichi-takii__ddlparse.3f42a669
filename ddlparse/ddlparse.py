@@ -389,7 +389,8 @@ class DdlParseTable(DdlParseTableColumnBase):
     @property
     def schema(self):
         """Schema name"""
-        return self._schema
+        """TODO: Implement this function"""
+        pass
 
     @schema.setter
     def schema(self, schema):
