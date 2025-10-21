@@ -318,8 +318,7 @@ class DdlParseColumnDict(OrderedDict, DdlParseBase):
     """
 
     def __init__(self, source_database=None):
-        super().__init__()
-        self.source_database = source_database
+        self._source_database = source_database
 
     def __getitem__(self, key):
         return super().__getitem__(key.lower())
